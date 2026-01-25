@@ -1,7 +1,7 @@
 # Favorite Things - Our Class
 
 favorites = [
-    # Add your favorite thing here!
+    {"avraham":"drums"}
     {"ari weinberg", "Modern Operating Systems book"}
 ]
 
