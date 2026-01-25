@@ -2,6 +2,7 @@
 
 favorites = [
     # Add your favorite thing here!
+    {"ari weinberg", "Modern Operating Systems book"}
 ]
 
 print("Our favorites:")
