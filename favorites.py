@@ -2,7 +2,7 @@
 
 favorites = [
     {"ari weinberg", "Modern Operating Systems book"},
-    {"avraham":"drums"}
+    {"avraham":"My self"}
 ]
 
 print("Our favorites:")
