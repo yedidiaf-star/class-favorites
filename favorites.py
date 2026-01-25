@@ -2,6 +2,7 @@
 
 favorites = [
     # Add your favorite thing here!
+    {"Chaim": "Avi klein"}
 ]
 
 print("Our favorites:")
