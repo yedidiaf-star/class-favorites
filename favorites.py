@@ -2,6 +2,7 @@
 
 favorites = [
     {"ari weinberg", "Modern Operating Systems book"},
+    {"simcha": "plants"},
     {"Or", "Shtaygen with Maguri"},
     {"Avi Klein":"Technology"},
     {"Netanel":"eat"},
