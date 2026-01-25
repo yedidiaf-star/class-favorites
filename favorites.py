@@ -1,9 +1,10 @@
 # Favorite Things - Our Class
 
 favorites = [
-    # Add your favorite thing here!
+    {"avraham":"drums"}
 ]
 
 print("Our favorites:")
 for item in favorites:
     print(f"- {item}")
+
