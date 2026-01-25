@@ -6,7 +6,8 @@ favorites = [
     {"Avi Klein":"Technology"},
     {"Netanel":"eat"},
     {"avraham":"My self"},
-    {"Chaim": "Avi klein"}
+    {"Chaim": "Avi klein"},
+    {"Elyasaf maguri": "Tora"}
 ]
 
 print("Our favorites:")
