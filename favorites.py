@@ -1,4 +1,3 @@
-# Favorite Things - Our Class
 
 favorites = [
     {"ari weinberg", "Modern Operating Systems book"},
